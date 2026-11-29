@@ -2,9 +2,9 @@
 void swap(int *a, int *b, int *c);
 void swap(int *a, int *b, int *c){
     int temp;
-    temp = *a; // c ki value safe rakh li
-    *a = *b;   // b ki value c me daal di
-    *b = *c;   // a ki value b me daal di
+    temp = *a; 
+    *a = *b;   
+    *b = *c;   
     *c= temp;
 }
     int main(){

@@ -13,7 +13,7 @@ int main() {
         
         if (otp < 1000 || otp > 9999) {
             attempts++;
-            printf("invalid digits educate yourself mf!\n");
+            printf("invalid digits!\n");
             if (attempts < maxattempts) {
                 printf("try again!\n");
             }
@@ -22,21 +22,21 @@ int main() {
 
         
         if (otp == 1234) {
-            printf("correct otp blud..gng forever\n");
+            printf("correct otp! you may access\n");
             break;
         }
 
         
         attempts++;
         if (attempts < maxattempts) {
-            printf("looks like you're not da one try again!\n");
+            printf("try again!\n");
         }
 
     } while (otp != 1234 && attempts < maxattempts);
 
     
     if (attempts == maxattempts && otp != 1234) {
-        printf("too much ATTEMPTS nga...imma spank yo fine ahh account rq!\n");
+        printf("too much ATTEMPTS! try again later\n");
     }
 
     return 0;
